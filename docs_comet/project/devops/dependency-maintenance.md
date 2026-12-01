@@ -215,3 +215,9 @@ request a human-authored current-head AI review before merge.
   `GHSA-ghv9-86vm-4v8m` without suppressing the fail-closed OSV scan. The
   global seven-day release cooldown remains intact; only
   `cross-spawn@7.1.0` is exempted for immediate installation.
+- `eslint-plugin-unicorn` v79 → v80: preserve the explicit
+  `unicorn/no-array-callback-reference` rule on ESLint 10.15.0, retain the
+  current security-fixed resolutions including `cross-spawn` 7.1.0, and
+  verify prototype linting plus the complete preflight chain. Do not enable
+  the three new v80 rules or opt into `unicorn/no-async-promise-finally` after
+  its removal from the recommended and unopinionated presets.
