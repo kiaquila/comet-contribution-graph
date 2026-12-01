@@ -210,4 +210,8 @@ request a human-authored current-head AI review before merge.
   flags and strict tool allow lists; accept v1.0.277's use of base-branch
   instructions as a pull-request security boundary; do not opt into fork
   execution; and verify the complete preflight chain before final-head Codex
-  review.
+  review. The same maintenance branch raises transitive `cross-spawn` from
+  7.0.6 to the first patched release, 7.1.0, to remediate critical advisory
+  `GHSA-ghv9-86vm-4v8m` without suppressing the fail-closed OSV scan. The
+  global seven-day release cooldown remains intact; only
+  `cross-spawn@7.1.0` is exempted for immediate installation.
