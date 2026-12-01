@@ -204,3 +204,14 @@ request a human-authored current-head AI review before merge.
   lockfile updates, including `minimatch` 11.0.8; and verify a frozen install,
   prototype linting, HTML validation, formatting, Action distribution, and the
   complete preflight chain without relaxing configuration.
+- `anthropics/claude-code-action` 1.0.276 → 1.0.286: keep the Claude agent
+  and dormant Claude review workflows pinned to the same immutable release
+  commit; retain their explicit `--permission-mode acceptEdits` compatibility
+  flags and strict tool allow lists; accept v1.0.277's use of base-branch
+  instructions as a pull-request security boundary; do not opt into fork
+  execution; and verify the complete preflight chain before final-head Codex
+  review. The same maintenance branch raises transitive `cross-spawn` from
+  7.0.6 to the first patched release, 7.1.0, to remediate critical advisory
+  `GHSA-ghv9-86vm-4v8m` without suppressing the fail-closed OSV scan. The
+  global seven-day release cooldown remains intact; only
+  `cross-spawn@7.1.0` is exempted for immediate installation.
