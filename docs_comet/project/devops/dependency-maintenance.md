@@ -221,3 +221,13 @@ request a human-authored current-head AI review before merge.
   verify prototype linting plus the complete preflight chain. Do not enable
   the three new v80 rules or opt into `unicorn/no-async-promise-finally` after
   its removal from the recommended and unopinionated presets.
+- `anthropics/claude-code-action` 1.0.286 → 1.0.290: keep the Claude agent
+  and dormant Claude review workflows pinned to the same immutable release
+  commit; retain their explicit `--permission-mode acceptEdits` compatibility
+  flags, strict tool allow lists, and fork opt-in disabled. Accept upstream's
+  cancellation cleanup, default fork refusal, plain-text logging, buffered
+  comment handling, and `GITHUB_OUTPUT` restoration without changing local
+  workflow policy. Raise transitive `cross-spawn` to 7.1.1 and resolve
+  `minimatch` to 11.0.10 to remediate `GHSA-w3gc-668g-rf8f` and
+  `GHSA-3924-r96c-gp9w`; both fixed releases have cleared the seven-day
+  release-age floor, so no new cooldown exception or OSV suppression is used.
