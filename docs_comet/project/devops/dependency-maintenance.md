@@ -231,3 +231,10 @@ request a human-authored current-head AI review before merge.
   `minimatch` to 11.0.10 to remediate `GHSA-w3gc-668g-rf8f` and
   `GHSA-3924-r96c-gp9w`; both fixed releases have cleared the seven-day
   release-age floor, so no new cooldown exception or OSV suppression is used.
+- Grouped development-tooling maintenance (`@types/node` 26.6.6 → 26.6.11,
+  ESLint 10.15.0 → 10.16.0, and html-validate 11.21.1 → 11.24.0): preserve the
+  existing flat ESLint config, explicit Unicorn rule, TypeScript and
+  HTML-validation policy, and formatting configuration; retain the patched
+  `cross-spawn` 7.1.1 and `minimatch` 11.0.10 resolutions from the current
+  base; and verify a frozen install plus the complete preflight chain without
+  relaxing validation.
