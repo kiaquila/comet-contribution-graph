@@ -16,8 +16,9 @@
 
 ## Verification
 
-- [ ] Complete a frozen lockfile install.
-- [ ] Run `pnpm run preflight` on the final local implementation.
+- [x] Complete a frozen lockfile install.
+- [x] Run `pnpm run preflight` on the final local implementation (180 tests
+      passed).
 - [ ] Publish the final head and request current-head Codex review once.
 - [ ] Confirm the required GitHub checks and review threads are clear.
 - [ ] Observe the two-minute merge-ready hold and confirm the PR is merged.
