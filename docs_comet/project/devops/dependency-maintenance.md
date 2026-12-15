@@ -244,3 +244,11 @@ request a human-authored current-head AI review before merge.
   `globals` 17.14.0 → 17.15.0 update; retain all current security-fixed
   resolutions; and verify a frozen install plus the complete preflight chain
   without relaxing validation.
+- `anthropics/claude-code-action` 1.0.290 → 1.0.296: keep the Claude agent
+  and dormant Claude review workflows pinned to the same immutable release
+  commit; retain their explicit `--permission-mode acceptEdits` compatibility
+  flags, strict tool allow lists, and fork opt-in disabled. Accept upstream's
+  Claude Code and Agent SDK patch updates, advisory dependency maintenance,
+  base-branch `.gitattributes` restoration hardening, and Mix home directory
+  file-tool restrictions without changing local workflow policy; verify the
+  complete preflight chain before final-head Codex review.
