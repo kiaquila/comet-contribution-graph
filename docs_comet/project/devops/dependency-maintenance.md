@@ -238,3 +238,9 @@ request a human-authored current-head AI review before merge.
   `cross-spawn` 7.1.1 and `minimatch` 11.0.10 resolutions from the current
   base; and verify a frozen install plus the complete preflight chain without
   relaxing validation.
+- Grouped development-tooling maintenance (html-validate 11.24.0 → 11.25.0
+  and Prettier 3.10.1 → 3.10.2): preserve the existing ESLint,
+  HTML-validation, and formatting configuration; accept the lockfile-only
+  `globals` 17.14.0 → 17.15.0 update; retain all current security-fixed
+  resolutions; and verify a frozen install plus the complete preflight chain
+  without relaxing validation.
