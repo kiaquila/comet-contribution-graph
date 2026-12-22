@@ -252,3 +252,11 @@ request a human-authored current-head AI review before merge.
   base-branch `.gitattributes` restoration hardening, and Mix home directory
   file-tool restrictions without changing local workflow policy; verify the
   complete preflight chain before final-head Codex review.
+- `anthropics/claude-code-action` 1.0.296 → 1.0.298: keep the Claude agent
+  and dormant Claude review workflows pinned to the same immutable release
+  commit; retain their explicit `--permission-mode acceptEdits` compatibility
+  flags, strict tool allow lists, and fork opt-in disabled. Accept upstream's
+  approvals policy, safer base-branch configuration restore, stricter `gh`
+  flag validation, rendered GitHub text handling, and bundled Claude Code
+  patch update without changing local workflow policy; verify the complete
+  preflight chain before final-head Codex review.
