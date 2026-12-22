@@ -260,3 +260,10 @@ request a human-authored current-head AI review before merge.
   flag validation, rendered GitHub text handling, and bundled Claude Code
   patch update without changing local workflow policy; verify the complete
   preflight chain before final-head Codex review.
+- Grouped development-tooling maintenance (`@types/node` 26.6.11 → 26.6.12,
+  `@vercel/ncc` 0.45.0 → 0.45.1, ESLint 10.16.0 → 10.17.0, html-validate
+  11.25.0 → 11.29.0, and Prettier 3.10.2 → 3.10.3): preserve the existing
+  type, flat ESLint, HTML-validation, and formatting policy; rebuild and
+  verify the checked-in Action distribution with NCC 0.45.1; retain the
+  repository's security-fixed resolutions; and verify a frozen install plus
+  the complete preflight chain without relaxing validation.
