@@ -278,3 +278,7 @@ request a human-authored current-head AI review before merge.
   and verify that prototype lint accepts inline callback wrappers and reports
   direct array callback references under `unicorn/no-array-callback-reference`.
   Verify the frozen install and full preflight chain with ESLint 10.17.0.
+- globals 17.15.0 → 17.15.1, html-validate 11.29.0 → 11.30.0, and TypeScript
+  7.0.2 → 7.1.2: verify the frozen install, prototype lint, HTML validation,
+  type checking, and an exact match between the rebuilt Action and the tracked
+  bundle. Keep the patched DOM dependency chain in the lockfile.
