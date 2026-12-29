@@ -274,3 +274,7 @@ request a human-authored current-head AI review before merge.
   DOM dependencies. Verify the frozen install, prototype lint, and required
   GitHub checks. Reassess the temporary parser override at the next
   `eslint-plugin-html` upgrade.
+- `eslint-plugin-unicorn` 80.0.0 → 81.0.2: keep the explicit flat-config rules
+  and verify that prototype lint accepts inline callback wrappers and reports
+  direct array callback references under `unicorn/no-array-callback-reference`.
+  Verify the frozen install and full preflight chain with ESLint 10.17.0.

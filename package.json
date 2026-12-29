@@ -34,7 +34,7 @@
     "@vercel/ncc": "^0.45.1",
     "eslint": "10.17.0",
     "eslint-plugin-html": "^8",
-    "eslint-plugin-unicorn": "^80",
+    "eslint-plugin-unicorn": "^81",
     "globals": "^17",
     "html-validate": "^11.29.0",
     "prettier": "^3.10.3",
