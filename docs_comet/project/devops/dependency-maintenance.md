@@ -274,3 +274,7 @@ request a human-authored current-head AI review before merge.
   DOM dependencies. Verify the frozen install, prototype lint, and required
   GitHub checks. Reassess the temporary parser override at the next
   `eslint-plugin-html` upgrade.
+- html-validate 11.29.0 → 11.30.0 and TypeScript 7.0.2 → 7.1.2: verify the
+  frozen install, existing HTML validation and type checks, and an exact match
+  between the rebuilt Action and the checked-in bundle. Retain the patched
+  DOM dependency chain and the existing validator and compiler settings.
