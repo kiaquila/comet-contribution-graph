@@ -267,3 +267,10 @@ request a human-authored current-head AI review before merge.
   verify the checked-in Action distribution with NCC 0.45.1; retain the
   repository's security-fixed resolutions; and verify a frozen install plus
   the complete preflight chain without relaxing validation.
+- `google/osv-scanner-action/osv-scanner-action` v2.7.1 → v2.8.0: preserve the
+  immutable pin and fail-closed scan. Address the six `domutils` advisories
+  from the initial scan by scoping `htmlparser2` 11.0.0 to
+  `eslint-plugin-html` 8.2.1, which resolves `domutils` 4.1.2 and compatible
+  DOM dependencies. Verify the frozen install, prototype lint, and required
+  GitHub checks. Reassess the temporary parser override at the next
+  `eslint-plugin-html` upgrade.
